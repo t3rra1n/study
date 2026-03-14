@@ -1,0 +1,12 @@
+{
+  "name": "hello-claude",
+  "version": "1.0.0",
+  "description": "A simple Hello World web server made with Claude Code",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["hello-world", "node", "http-server"],
+  "author": "",
+  "license": "MIT"
+}
